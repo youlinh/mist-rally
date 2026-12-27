@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1517">
+  <title>雾岭疾驰 · MIST RALLY</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ff631f' d='M0 32 18 6l6 9 5-6 11 23H22l-4-7-5 7zm11-5h1l6-9 6 9h7l-4-8-4 5-5-9z'/%3E%3C/svg%3E">
+  <style>/*STYLE*/</style>
+</head>
+<body data-view="menu">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM15.7 8.3a5.5 5.5 0 0 1 0 7.4M18.5 5.5a9.5 9.5 0 0 1 0 13"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+  <symbol id="i-small" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4M4 15h5v5m6 0v-5h5"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.7 2.5h4.6l.6 2.5 2.3 1.3 2.5-.7 2.2 3.9-1.9 1.8v2.4l1.7 1.5-2.3 3.7-2.6-.6-2.1 1.2-.6 2.1H9.9l-.7-2.2-2.1-1.2-2.5.5-2.3-3.9 1.8-1.6v-2.5L2.2 9.1l2.3-3.8 2.5.8 2.1-1.2Z"/><circle cx="12" cy="12" r="3.3"/></symbol>
+  <symbol id="i-rain" viewBox="0 0 24 24"><path d="M5 15a4 4 0 1 1 .4-8 6.3 6.3 0 0 1 12.1 1A4 4 0 0 1 19 15M9 14l-2 5m6-5-3 7m7-7-2 5"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2.6"/><circle cx="19" cy="6" r="2.6"/><path d="M7.8 18H18a3 3 0 0 0 0-6H6a3 3 0 0 1 0-6h10"/></symbol>
+  <symbol id="i-hill" viewBox="0 0 24 24"><path d="M1 19 10 4l5 8 3-5 5 12H1zM7 10l3 2 3-2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="m3 21 4-18m-.2.8c5-3 8 3 15 .2l-2.3 10c-6.7 2.5-10-3.5-15-.2"/><path fill="currentColor" stroke="none" d="m7 4 5 0-1 5-5-1zm4 5 5 1-1 5-5-1zm6-4 5-1-1 5-5 1z"/></symbol>
+  <symbol id="i-practice" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></symbol>
+  <symbol id="i-keys" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="2.4"/><path d="M5 9h.3m3 0h.3m3.1 0h.4m3.1 0h.3m3 0h.3M5 12h.3m3 0h.3m3.1 0h.4m3.1 0h.3m3 0h.3M8 15h8"/></symbol>
+  <symbol id="i-ghost" viewBox="0 0 24 24"><path d="M4 21V10a8 8 0 0 1 16 0v11l-4-3-4 3-4-3Z"/><path d="M9 10v2m6-2v2"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 3h12v5c0 10-12 10-12 0zm0 2H2c0 4 1 6 4.5 6.5M18 5h4c0 4-1 6-4.5 6.5M12 16v4m-4 1h8"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="i-go" viewBox="0 0 24 24"><path d="M3 4l7 8-7 8m10-16 7 8-7 8" stroke-width="3.6" stroke-linecap="butt"/></symbol>
+  <symbol id="i-enter" viewBox="0 0 24 24"><path d="M21 5v9H3m5-5-5 5 5 5"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8" stroke-width="2.8"/></symbol>
+  <symbol id="i-cone" viewBox="0 0 24 24"><path d="M3 20h18M5 20l6-17h2l6 17M8 12l7-3M6 17l11-4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="8"/><path d="M10 2h4M12 6V2m6 6 2-2m-8 4v4l2 1"/></symbol>
+</svg>
+<canvas id="trail" aria-label="第一人称摩托拉力赛"></canvas>
+<div id="poster"></div><div id="shade"></div>
+<canvas id="rain" aria-hidden="true"></canvas>
+<header class="top">
+  <div class="brand" aria-label="Mist Rally">
+    <svg viewBox="0 0 58 34" fill="currentColor"><path d="M0 30 24 2l7 10 9-10 18 28H35l-7-10-8 10H10l15-18-2-3L6 30zM32 16l6 9h9L39 12l-5 6z"/></svg>
+    <strong>MIST<span>RALLY</span></strong>
+  </div>
+  <div class="utilities">
+    <button class="square" id="sound" aria-label="静音" title="静音" data-icon="volume"></button>
+    <button class="square" id="settings" aria-label="设置" title="设置" data-icon="settings"></button>
+    <button class="square" id="fullscreen" aria-label="全屏" title="全屏" data-icon="full"></button>
+  </div>
+</header>
+<main id="home">
+  <h1>雾岭<span>疾驰</span></h1>
+  <div class="facts"><span><i data-icon="route"></i><b id="distance">6.00 KM</b></span><em></em><span><i data-icon="hill"></i><span id="sectorCount">7 个赛段</span></span><em></em><span><i data-icon="rain"></i>雨天</span></div>
+  <div id="modes" class="segment mode">
+    <button id="rally" aria-pressed="true"><i data-icon="flag"></i>全程拉力</button>
+    <button id="practice" aria-pressed="false"><i data-icon="practice"></i>分段练习</button>
+  </div>
+  <div id="sectorPick" hidden>
+    <button id="prev" aria-label="上一赛段"><i class="left" data-icon="right"></i></button>
+    <button id="sectorName" title="选择赛段">01　冷杉林道</button>
+    <button id="next" aria-label="下一赛段" data-icon="right"></button>
+  </div>
+  <div class="caption"><strong>比赛难度</strong><span><i data-icon="cone"></i><span id="obstacles">22 处障碍</span></span></div>
+  <div class="segment choice" id="levels">
+    <button data-level="0">休闲</button>
+    <button data-level="1" aria-pressed="true">标准</button>
+    <button data-level="2">挑战</button>
+  </div>
+  <button class="action" id="start"><i data-icon="go"></i><strong id="actionText">开始比赛</strong><span class="enter" data-icon="enter"></span></button>
+</main>
+<footer>
+  <button id="guide"><i data-icon="keys"></i>操作指南</button>
+  <button id="ghost"><i data-icon="ghost"></i>幽灵车<span id="ghostState">关</span></button>
+  <button id="records"><i data-icon="trophy"></i><span>个人最佳</span><b id="best">--:--.---</b></button>
+</footer>
+<section id="hud" hidden>
+  <div class="dashboard">
+    <div class="tag"><span id="stageNum"></span><span id="stageName"></span></div>
+    <b id="clock">00:00.000</b>
+    <div class="length"><i id="progress"></i></div>
+    <div class="stats"><span>目标 <b id="target"></b></span><span id="remaining"></span></div>
+    <div id="ghostGap" hidden></div>
+  </div>
+  <button class="square" id="pause" data-icon="pause" aria-label="暂停"></button>
+  <div id="pace">
+    <div class="turnRow"><svg viewBox="0 0 68 64"><path id="corner"/></svg><b id="grade"></b></div>
+    <div id="meters"></div>
+  </div>
+  <div id="notice" hidden></div>
+  <div id="ready">按住 W 或 ↑ 加速出发</div>
+  <div id="touch">
+    <div class="steering">
+      <button aria-label="向左" data-bind="left"><i class="left" data-icon="right"></i></button>
+      <button aria-label="向右" data-bind="right" data-icon="right"></button>
+    </div>
+    <div class="pedals">
+      <button data-bind="rear">后刹</button>
+      <button data-bind="brake">刹车</button>
+      <button data-bind="gas">油门</button>
+    </div>
+  </div>
+</section>
+<div id="impact"></div>
+<div id="overlay" hidden><section id="dialog" role="dialog" aria-modal="true" aria-labelledby="headline"></section></div>
+<div id="toast" role="status" hidden></div>
+<script>/*GAME*/</script>
+</body>
+</html>
