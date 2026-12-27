@@ -382,4 +382,6 @@ function frame(ts) {
 }
 body.classList.toggle('touch',touch)
 select()
+body.dataset.view=view
+$('boot').remove()
 requestAnimationFrame(frame)

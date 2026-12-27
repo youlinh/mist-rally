@@ -24,6 +24,16 @@ def capture(tab, name):
     tab.screenshot(path=OUT / (name + '.png'))
 
 
+def before_bundle(browser):
+    # A slow connection can deliver the menu markup before the embedded game.
+    p = browser.new_page(offline=True)
+    p.set_content((ROOT / 'index.html').read_text(encoding='utf-8').split('<script>', 1)[0])
+    assert p.locator('#boot').is_visible()
+    assert p.locator('#start').is_hidden()
+    p.context.close()
+    print('Loading screen passed')
+
+
 def desktop(browser):
     p = open_game(browser, 1366, 768)
     capture(p, 'menu')
@@ -165,6 +175,7 @@ def mobile(browser):
 
 with sync_playwright() as pw:
     browser = pw.chromium.launch(args=['--enable-unsafe-swiftshader', '--mute-audio'])
+    before_bundle(browser)
     desktop(browser)
     mobile(browser)
     course(browser)
